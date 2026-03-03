@@ -1,0 +1,43 @@
+volumes:
+  shared_sync:
+
+services:
+  world_setup:
+    build:
+      context: .
+      dockerfile: world_setup/dockerfile
+    environment:
+      - CARLA_HOST=host.docker.internal
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./common:/app/common:ro
+      - ./spawned_shoulder_vehicles.json:/app/spawned_shoulder_vehicles.json
+      - shared_sync:/app/shared_sync
+    networks:
+      - carla-net
+
+  gen_dataset:
+    build:
+      context: .
+      dockerfile: gen_dataset/dockerfile
+    depends_on:
+      - world_setup
+    environment:
+      - CARLA_HOST=host.docker.internal
+      - PYTHONUNBUFFERED=1
+      - DATASET_ROOT=/app/output/
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./common:/app/common:ro
+      - ./spawned_shoulder_vehicles.json:/app/spawned_shoulder_vehicles.json:ro
+      - ./dataset_output:/app/output
+      - shared_sync:/app/shared_sync
+    networks:
+      - carla-net
+
+
+networks:
+  carla-net:
+    driver: bridge

@@ -1,0 +1,17 @@
+FROM python:3.7-slim
+
+WORKDIR /app
+
+# 1) Copia i requirements dalla cartella common e dalla cartella world_setup
+COPY common/requirements.common.txt ./
+COPY world_setup/requirements.txt ./
+
+# 2) Installa
+RUN pip install --no-cache-dir \
+      -r requirements.common.txt \
+      -r requirements.txt
+
+# 3) Copia solo il file di setup
+COPY world_setup/setupWorld.py ./
+
+CMD ["python", "setupWorld.py"]

@@ -1,0 +1,3 @@
+from common.datasetUtils import convert_to_yolo_obb
+root_folder="dataset-20250802_1608"
+convert_to_yolo_obb(root_folder)

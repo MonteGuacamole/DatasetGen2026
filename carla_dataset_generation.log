@@ -1,0 +1,1991 @@
+23:36:19 - INFO - === AVVIO GENERAZIONE DATASET CARLA ===
+23:36:19 - INFO - Dataset verrà salvato in: dataset-20260202_2336
+23:36:19 - INFO - Connessione al server CARLA su localhost...
+23:36:21 - INFO - Connesso al mondo CARLA con successo
+23:36:21 - INFO - Modalità sincrona attivata (20 FPS)
+23:36:21 - INFO - Ricerca posti di parcheggio in corso...
+23:37:36 - INFO - Trovati 128 posti di parcheggio
+23:37:36 - INFO - Spawn del veicolo ego...
+23:37:36 - INFO - Veicolo ego spawned con successo
+23:37:36 - INFO - Configurazione sensori (RGB + Segmentazione)...
+23:37:36 - INFO - Sensori configurati e attivi
+23:37:36 - INFO - Autopilota attivato
+23:37:36 - INFO - Configurazione traffico NPC...
+23:37:36 - INFO - Attivati 30 veicoli NPC
+23:37:36 - INFO - === INIZIO GENERAZIONE DATASET ===
+23:37:36 - INFO - Comandi: 'p' = debug visivo, 'q' = termina
+23:37:39 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:37:40 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:37:41 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:37:42 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:37:43 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:37:44 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:37:46 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:37:47 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:37:48 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:37:49 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:37:50 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:37:51 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:37:51 - INFO - PROGRESSO - Frame:    184 | Salvati:   12 | Parcheggi frame corrente:  0 | FPS:  12.2 | Tempo: 15s | Meteo: Soleggiato
+23:37:52 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:37:53 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:37:54 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:37:55 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:37:56 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:37:58 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:37:59 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:00 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:01 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:02 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:04 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:05 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:06 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:06 - INFO - SALVATAGGIO - Frame #25: 094020.png (0 annotazioni)
+23:38:06 - INFO - PROGRESSO - Frame:    377 | Salvati:   25 | Parcheggi frame corrente:  0 | FPS:  12.5 | Tempo: 30s | Meteo: Soleggiato
+23:38:07 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:09 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:10 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:12 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:13 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:14 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:16 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:17 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:18 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:19 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:20 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:21 - INFO - PROGRESSO - Frame:    553 | Salvati:   36 | Parcheggi frame corrente:  0 | FPS:  12.3 | Tempo: 45s | Meteo: Soleggiato
+23:38:21 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:22 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:23 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:24 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:25 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:26 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:27 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:29 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:30 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:31 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:33 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:34 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:35 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:37 - INFO - Meteo cambiato: Pioggia forte
+23:38:38 - INFO - PROGRESSO - Frame:    736 | Salvati:   49 | Parcheggi frame corrente:  0 | FPS:  12.1 | Tempo: 1m 0s | Meteo: Pioggia forte
+23:38:41 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:41 - INFO - SALVATAGGIO - Frame #50: 094396.png (0 annotazioni)
+23:38:42 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:43 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:44 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:45 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:47 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:48 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:49 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:50 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:52 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:52 - INFO - PROGRESSO - Frame:    890 | Salvati:   59 | Parcheggi frame corrente:  0 | FPS:  11.7 | Tempo: 1m 15s | Meteo: Pioggia forte
+23:38:53 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:54 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:56 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:57 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:38:59 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:00 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:01 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:03 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:04 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:05 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:06 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:07 - INFO - PROGRESSO - Frame:   1058 | Salvati:   70 | Parcheggi frame corrente:  0 | FPS:  11.6 | Tempo: 1m 30s | Meteo: Pioggia forte
+23:39:08 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:09 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:10 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:11 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:13 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:13 - INFO - SALVATAGGIO - Frame #75: 094772.png (0 annotazioni)
+23:39:14 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:15 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:16 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:17 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:19 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:20 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:21 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:22 - INFO - PROGRESSO - Frame:   1243 | Salvati:   82 | Parcheggi frame corrente:  0 | FPS:  11.7 | Tempo: 1m 45s | Meteo: Pioggia forte
+23:39:22 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:24 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:25 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:26 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:27 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:29 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:30 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:31 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:32 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:34 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:35 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:36 - INFO - Meteo cambiato: Soleggiato
+23:39:36 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:37 - INFO - PROGRESSO - Frame:   1420 | Salvati:   94 | Parcheggi frame corrente:  0 | FPS:  11.7 | Tempo: 2m 1s | Meteo: Soleggiato
+23:39:38 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:39 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:40 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:41 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:43 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:44 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:44 - INFO - SALVATAGGIO - Frame #100: 095149.png (0 annotazioni)
+23:39:45 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:47 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:48 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:49 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:49 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:50 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:51 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:52 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:52 - INFO - PROGRESSO - Frame:   1627 | Salvati:  108 | Parcheggi frame corrente:  0 | FPS:  12.0 | Tempo: 2m 16s | Meteo: Soleggiato
+23:39:53 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:54 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:54 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:55 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:56 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:57 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:58 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:39:59 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:00 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:01 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:02 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:03 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:04 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:05 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:06 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:07 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:07 - INFO - PROGRESSO - Frame:   1871 | Salvati:  124 | Parcheggi frame corrente:  0 | FPS:  12.4 | Tempo: 2m 31s | Meteo: Soleggiato
+23:40:08 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:08 - INFO - SALVATAGGIO - Frame #125: 095529.png (0 annotazioni)
+23:40:09 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:10 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:11 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:12 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:13 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:14 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:15 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:16 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:17 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:19 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:20 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:21 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:22 - INFO - PROGRESSO - Frame:   2067 | Salvati:  137 | Parcheggi frame corrente:  0 | FPS:  12.4 | Tempo: 2m 46s | Meteo: Soleggiato
+23:40:23 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:24 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:25 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:26 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:28 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:29 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:30 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:32 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:33 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:34 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:35 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:36 - INFO - Meteo cambiato: Piovoso
+23:40:36 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:37 - INFO - PROGRESSO - Frame:   2246 | Salvati:  149 | Parcheggi frame corrente:  0 | FPS:  12.4 | Tempo: 3m 1s | Meteo: Piovoso
+23:40:38 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:38 - INFO - SALVATAGGIO - Frame #150: 095906.png (0 annotazioni)
+23:40:39 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:41 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:42 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:43 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:45 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:46 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:48 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:49 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:50 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:51 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:52 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:52 - INFO - PROGRESSO - Frame:   2426 | Salvati:  161 | Parcheggi frame corrente:  0 | FPS:  12.4 | Tempo: 3m 16s | Meteo: Piovoso
+23:40:53 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:54 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:55 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:56 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:57 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:58 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:40:59 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:00 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:00 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:01 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:02 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:03 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:04 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:06 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:06 - INFO - SALVATAGGIO - Frame #175: 096281.png (0 annotazioni)
+23:41:07 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:08 - INFO - PROGRESSO - Frame:   2649 | Salvati:  176 | Parcheggi frame corrente:  0 | FPS:  12.5 | Tempo: 3m 31s | Meteo: Piovoso
+23:41:08 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:09 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:10 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:12 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:13 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:14 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:15 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:16 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:17 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:19 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:20 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:21 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:22 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:23 - INFO - PROGRESSO - Frame:   2837 | Salvati:  189 | Parcheggi frame corrente:  0 | FPS:  12.5 | Tempo: 3m 46s | Meteo: Piovoso
+23:41:24 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:25 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:26 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:27 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:29 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:30 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:31 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:32 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:33 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:35 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:36 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:36 - INFO - SALVATAGGIO - Frame #200: 096656.png (0 annotazioni)
+23:41:36 - INFO - Meteo cambiato: Pioggia forte
+23:41:37 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:38 - INFO - PROGRESSO - Frame:   3020 | Salvati:  201 | Parcheggi frame corrente:  0 | FPS:  12.5 | Tempo: 4m 1s | Meteo: Pioggia forte
+23:41:38 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:40 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:41 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:42 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:43 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:45 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:46 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:47 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:48 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:50 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:51 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:52 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:53 - INFO - PROGRESSO - Frame:   3199 | Salvati:  213 | Parcheggi frame corrente:  0 | FPS:  12.5 | Tempo: 4m 16s | Meteo: Pioggia forte
+23:41:54 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:55 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:56 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:57 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:41:59 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:00 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:01 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:03 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:04 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:05 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:06 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:07 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:07 - INFO - SALVATAGGIO - Frame #225: 097031.png (0 annotazioni)
+23:42:08 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:08 - INFO - PROGRESSO - Frame:   3392 | Salvati:  226 | Parcheggi frame corrente:  0 | FPS:  12.5 | Tempo: 4m 31s | Meteo: Pioggia forte
+23:42:09 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:10 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:11 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:12 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:13 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:14 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:15 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:16 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:17 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:18 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:19 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:20 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:21 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:22 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:23 - INFO - PROGRESSO - Frame:   3609 | Salvati:  240 | Parcheggi frame corrente:  0 | FPS:  12.6 | Tempo: 4m 46s | Meteo: Pioggia forte
+23:42:23 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:24 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:25 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:26 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:27 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:28 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:29 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:30 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:31 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:32 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:32 - INFO - SALVATAGGIO - Frame #250: 097407.png (0 annotazioni)
+23:42:34 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:35 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:36 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:36 - INFO - Meteo cambiato: Pioggia forte
+23:42:37 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:38 - INFO - PROGRESSO - Frame:   3814 | Salvati:  254 | Parcheggi frame corrente:  0 | FPS:  12.6 | Tempo: 5m 1s | Meteo: Pioggia forte
+23:42:39 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:40 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:42 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:43 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:45 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:46 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:47 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:49 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:50 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:52 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:53 - INFO - PROGRESSO - Frame:   3972 | Salvati:  264 | Parcheggi frame corrente:  0 | FPS:  12.5 | Tempo: 5m 16s | Meteo: Pioggia forte
+23:42:53 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:55 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:56 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:58 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:42:59 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:43:00 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:43:02 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:43:03 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:43:05 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:43:06 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:43:07 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:43:07 - INFO - SALVATAGGIO - Frame #275: 097782.png (0 annotazioni)
+23:43:08 - INFO - PROGRESSO - Frame:   4130 | Salvati:  275 | Parcheggi frame corrente:  0 | FPS:  12.5 | Tempo: 5m 31s | Meteo: Pioggia forte
+23:43:09 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:43:10 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:43:11 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:43:13 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:43:14 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:43:15 - INFO - Salvataggio immagini in dataset-20260202_2336/images/rgb
+23:43:16 - WARNING - Interruzione da tastiera (Ctrl+C)
+23:43:16 - INFO - === STATISTICHE FINALI ===
+23:43:16 - INFO - Tempo totale di esecuzione: 5m 39s
+23:43:16 - INFO - Frame processati: 4225
+23:43:16 - INFO - Frame salvati: 281
+23:43:16 - INFO - Parcheggi totali rilevati: 0
+23:43:16 - INFO - Annotazioni totali: 0
+23:43:16 - INFO - FPS medio: 12.43
+23:43:16 - INFO - Annotazioni medie per frame salvato: 0.00
+23:43:16 - INFO - Dataset salvato in: dataset-20260202_2336
+23:43:16 - INFO - Avvio pulizia risorse...
+23:43:16 - ERROR - Errore durante pulizia risorse: trying to operate on a destroyed actor; an actor's function was called, but the actor is already destroyed.
+23:43:16 - INFO - === FINE GENERAZIONE DATASET ===
+17:33:12 - INFO - === AVVIO GENERAZIONE DATASET CARLA ===
+17:33:12 - INFO - Dataset verrà salvato in: dataset-20260204_1733
+17:33:12 - INFO - Connessione al server CARLA su localhost...
+17:33:15 - INFO - Connesso al mondo CARLA con successo
+17:33:15 - INFO - Modalità sincrona attivata (20 FPS)
+17:33:15 - INFO - Ricerca posti di parcheggio in corso...
+17:33:15 - INFO - Trovati 47 posti di parcheggio
+17:33:15 - INFO - Spawn del veicolo ego...
+17:33:15 - INFO - Veicolo ego spawned con successo
+17:33:15 - INFO - Configurazione sensori (RGB + Segmentazione)...
+17:33:15 - INFO - Sensori configurati e attivi
+17:34:12 - INFO - === AVVIO GENERAZIONE DATASET CARLA ===
+17:34:12 - INFO - Dataset verrà salvato in: dataset-20260204_1734
+17:34:12 - INFO - Connessione al server CARLA su localhost...
+17:34:14 - INFO - Connesso al mondo CARLA con successo
+17:34:15 - INFO - Modalità sincrona attivata (20 FPS)
+17:34:15 - INFO - Ricerca posti di parcheggio in corso...
+17:34:17 - INFO - Trovati 47 posti di parcheggio
+17:34:17 - INFO - Spawn del veicolo ego...
+17:34:17 - INFO - Veicolo ego spawned con successo
+17:34:17 - INFO - Configurazione sensori (RGB + Segmentazione)...
+17:34:17 - INFO - Sensori configurati e attivi
+17:34:17 - INFO - Autopilota attivato
+17:34:17 - INFO - Configurazione traffico NPC...
+17:34:17 - INFO - Attivati 29 veicoli NPC
+17:34:17 - INFO - === INIZIO GENERAZIONE DATASET ===
+17:34:17 - INFO - Comandi: 'p' = debug visivo, 'q' = termina
+17:34:20 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:22 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:23 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:24 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:25 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:26 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:27 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:28 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:28 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:29 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:30 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:30 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:31 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:32 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:32 - INFO - PROGRESSO - Frame:    216 | Salvati:   14 | Parcheggi frame corrente:  2 | FPS:  14.4 | Tempo: 15s | Meteo: Soleggiato
+17:34:32 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:33 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:34 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:34 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:35 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:36 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:36 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:37 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:38 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:38 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:39 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:39 - INFO - SALVATAGGIO - Frame #25: 017071.png (2 annotazioni)
+17:34:40 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:40 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:41 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:41 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:42 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:43 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:43 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:44 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:45 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:45 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:46 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:47 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:47 - INFO - PROGRESSO - Frame:    562 | Salvati:   37 | Parcheggi frame corrente:  2 | FPS:  18.7 | Tempo: 30s | Meteo: Soleggiato
+17:34:48 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:48 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:49 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:50 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:50 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:51 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:52 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:52 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:53 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:54 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:54 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:55 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:55 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:56 - INFO - SALVATAGGIO - Frame #50: 017520.png (2 annotazioni)
+17:34:56 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:57 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:57 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:58 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:59 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:34:59 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:00 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:01 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:01 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:02 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:02 - INFO - PROGRESSO - Frame:    911 | Salvati:   60 | Parcheggi frame corrente:  2 | FPS:  20.2 | Tempo: 45s | Meteo: Soleggiato
+17:35:02 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:03 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:03 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:04 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:05 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:05 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:06 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:07 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:07 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:08 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:08 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:09 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:10 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:10 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:11 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:11 - INFO - SALVATAGGIO - Frame #75: 017945.png (0 annotazioni)
+17:35:11 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:12 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:12 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:13 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:13 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:14 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:15 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:15 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:16 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:17 - INFO - Meteo cambiato: Notte serena
+17:35:17 - INFO - PROGRESSO - Frame:   1268 | Salvati:   84 | Parcheggi frame corrente:  0 | FPS:  21.1 | Tempo: 1m 0s | Meteo: Notte serena
+17:35:22 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:27 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:28 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:29 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:30 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:31 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:32 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:32 - INFO - PROGRESSO - Frame:   1376 | Salvati:   91 | Parcheggi frame corrente:  4 | FPS:  18.3 | Tempo: 1m 15s | Meteo: Notte serena
+17:35:32 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:33 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:34 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:35 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:36 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:37 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:38 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:39 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:40 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:40 - INFO - SALVATAGGIO - Frame #100: 018345.png (1 annotazioni)
+17:35:40 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:41 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:42 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:43 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:44 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:45 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:46 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:47 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:47 - INFO - PROGRESSO - Frame:   1631 | Salvati:  108 | Parcheggi frame corrente:  0 | FPS:  18.1 | Tempo: 1m 30s | Meteo: Notte serena
+17:35:47 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:49 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:50 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:51 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:52 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:53 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:54 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:55 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:56 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:57 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:57 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:35:58 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:00 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:01 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:02 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:02 - INFO - PROGRESSO - Frame:   1855 | Salvati:  123 | Parcheggi frame corrente:  2 | FPS:  17.6 | Tempo: 1m 45s | Meteo: Notte serena
+17:36:03 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:03 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:03 - INFO - SALVATAGGIO - Frame #125: 018749.png (3 annotazioni)
+17:36:04 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:05 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:06 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:07 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:08 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:10 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:11 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:12 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:13 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:14 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:15 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:16 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:17 - INFO - Meteo cambiato: Pioggia forte
+17:36:17 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:17 - INFO - PROGRESSO - Frame:   2071 | Salvati:  138 | Parcheggi frame corrente:  3 | FPS:  17.2 | Tempo: 2m 0s | Meteo: Pioggia forte
+17:36:18 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:19 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:21 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:22 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:23 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:23 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:24 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:25 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:26 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:27 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:28 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:28 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:29 - INFO - SALVATAGGIO - Frame #150: 019159.png (3 annotazioni)
+17:36:29 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:30 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:31 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:31 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:32 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:32 - INFO - PROGRESSO - Frame:   2335 | Salvati:  155 | Parcheggi frame corrente:  3 | FPS:  17.3 | Tempo: 2m 15s | Meteo: Pioggia forte
+17:36:33 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:33 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:34 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:35 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:36 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:36 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:37 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:38 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:39 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:39 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:40 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:41 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:41 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:42 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:43 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:43 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:44 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:45 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:45 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:46 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:46 - INFO - SALVATAGGIO - Frame #175: 019571.png (3 annotazioni)
+17:36:47 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:48 - INFO - PROGRESSO - Frame:   2654 | Salvati:  176 | Parcheggi frame corrente:  3 | FPS:  17.6 | Tempo: 2m 30s | Meteo: Pioggia forte
+17:36:48 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:48 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:49 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:50 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:50 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:51 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:52 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:53 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:53 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:54 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:55 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:56 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:56 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:57 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:58 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:59 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:36:59 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:00 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:01 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:02 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:03 - INFO - PROGRESSO - Frame:   2955 | Salvati:  196 | Parcheggi frame corrente:  3 | FPS:  17.9 | Tempo: 2m 45s | Meteo: Pioggia forte
+17:37:03 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:03 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:04 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:05 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:05 - INFO - SALVATAGGIO - Frame #200: 019979.png (3 annotazioni)
+17:37:06 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:06 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:07 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:08 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:09 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:10 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:11 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:11 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:12 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:13 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:14 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:15 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:16 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:17 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:17 - INFO - Meteo cambiato: Alba nebbiosa
+17:37:17 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:18 - INFO - PROGRESSO - Frame:   3226 | Salvati:  215 | Parcheggi frame corrente:  3 | FPS:  17.9 | Tempo: 3m 0s | Meteo: Alba nebbiosa
+17:37:18 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:19 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:20 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:21 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:22 - INFO - Salvataggio immagini in dataset-20260204_1734/images/rgb
+17:37:22 - WARNING - Interruzione da tastiera (Ctrl+C)
+17:37:22 - INFO - === STATISTICHE FINALI ===
+17:37:22 - INFO - Tempo totale di esecuzione: 3m 4s
+17:37:22 - INFO - Frame processati: 3302
+17:37:22 - INFO - Frame salvati: 220
+17:37:22 - INFO - Parcheggi totali rilevati: 5924
+17:37:22 - INFO - Annotazioni totali: 5924
+17:37:22 - INFO - FPS medio: 17.87
+17:37:22 - INFO - Annotazioni medie per frame salvato: 26.93
+17:37:22 - INFO - Dataset salvato in: dataset-20260204_1734
+17:37:22 - INFO - Avvio pulizia risorse...
+17:37:22 - ERROR - Errore durante pulizia risorse: trying to operate on a destroyed actor; an actor's function was called, but the actor is already destroyed.
+17:37:22 - INFO - === FINE GENERAZIONE DATASET ===
+17:54:26 - INFO - === AVVIO GENERAZIONE DATASET CARLA ===
+17:54:26 - INFO - Dataset verrà salvato in: dataset-20260204_1754
+17:54:26 - INFO - Connessione al server CARLA su localhost...
+17:54:28 - INFO - Connesso al mondo CARLA con successo
+17:54:29 - INFO - Modalità sincrona attivata (20 FPS)
+17:54:29 - INFO - Ricerca posti di parcheggio in corso...
+17:54:43 - INFO - Trovati 47 posti di parcheggio
+17:54:43 - INFO - Spawn del veicolo ego...
+17:54:43 - INFO - Veicolo ego spawned con successo
+17:54:43 - INFO - Configurazione sensori (RGB + Segmentazione)...
+17:54:43 - INFO - Sensori configurati e attivi
+17:54:47 - INFO - Autopilota attivato
+17:54:47 - INFO - Configurazione traffico NPC...
+17:54:47 - INFO - Attivati 25 veicoli NPC
+17:54:47 - INFO - === INIZIO GENERAZIONE DATASET ===
+17:54:47 - INFO - Comandi: 'p' = debug visivo, 'q' = termina
+17:54:48 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:48 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:49 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:49 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:49 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:50 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:50 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:51 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:51 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:51 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:52 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:52 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:52 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:53 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:53 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:54 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:54 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:55 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:55 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:55 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:56 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:56 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:57 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:57 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:58 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:58 - INFO - SALVATAGGIO - Frame #25: 020727.png (0 annotazioni)
+17:54:58 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:59 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:59 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:54:59 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:00 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:00 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:01 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:01 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:01 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:02 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:02 - INFO - PROGRESSO - Frame:    530 | Salvati:   35 | Parcheggi frame corrente:  0 | FPS:  35.3 | Tempo: 15s | Meteo: Soleggiato
+17:55:02 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:03 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:03 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:03 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:04 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:04 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:04 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:05 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:05 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:06 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:06 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:07 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:07 - INFO - Salvataggio immagini in dataset-20260204_1754/images/rgb
+17:55:07 - INFO - Terminazione richiesta dall'utente
+17:55:07 - INFO - === STATISTICHE FINALI ===
+17:55:07 - INFO - Tempo totale di esecuzione: 20s
+17:55:07 - INFO - Frame processati: 733
+17:55:07 - INFO - Frame salvati: 48
+17:55:07 - INFO - Parcheggi totali rilevati: 0
+17:55:07 - INFO - Annotazioni totali: 0
+17:55:07 - INFO - FPS medio: 35.93
+17:55:07 - INFO - Annotazioni medie per frame salvato: 0.00
+17:55:07 - INFO - Dataset salvato in: dataset-20260204_1754
+17:55:07 - INFO - Avvio pulizia risorse...
+17:55:58 - INFO - === AVVIO GENERAZIONE DATASET CARLA ===
+17:55:58 - INFO - Dataset verrà salvato in: dataset-20260204_1755
+17:55:58 - INFO - Connessione al server CARLA su localhost...
+17:56:02 - INFO - Connesso al mondo CARLA con successo
+17:56:03 - INFO - Modalità sincrona attivata (20 FPS)
+17:56:03 - INFO - Ricerca posti di parcheggio in corso...
+17:56:03 - INFO - Trovati 47 posti di parcheggio
+17:56:03 - INFO - Spawn del veicolo ego...
+17:56:03 - INFO - Veicolo ego spawned con successo
+17:56:03 - INFO - Configurazione sensori (RGB + Segmentazione)...
+17:56:03 - INFO - Sensori configurati e attivi
+17:56:03 - INFO - Autopilota attivato
+17:56:03 - INFO - Configurazione traffico NPC...
+17:56:03 - INFO - Attivati 30 veicoli NPC
+17:56:03 - INFO - === INIZIO GENERAZIONE DATASET ===
+17:56:03 - INFO - Comandi: 'p' = debug visivo, 'q' = termina
+17:56:06 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:07 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:08 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:08 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:09 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:10 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:11 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:12 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:13 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:14 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:14 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:15 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:16 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:17 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:18 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:18 - INFO - PROGRESSO - Frame:    228 | Salvati:   15 | Parcheggi frame corrente:  1 | FPS:  15.2 | Tempo: 15s | Meteo: Soleggiato
+17:56:19 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:20 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:21 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:22 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:23 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:24 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:24 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:25 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:26 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:27 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:27 - INFO - SALVATAGGIO - Frame #25: 000538.png (1 annotazioni)
+17:56:28 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:29 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:29 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:30 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:31 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:31 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:32 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:32 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:33 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:33 - INFO - PROGRESSO - Frame:    523 | Salvati:   34 | Parcheggi frame corrente:  1 | FPS:  17.4 | Tempo: 30s | Meteo: Soleggiato
+17:56:33 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:34 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:35 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:36 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:37 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:38 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:39 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:39 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:40 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:41 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:42 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:43 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:43 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:44 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:45 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:46 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:46 - INFO - SALVATAGGIO - Frame #50: 001032.png (2 annotazioni)
+17:56:46 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:47 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:48 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:48 - INFO - PROGRESSO - Frame:    806 | Salvati:   53 | Parcheggi frame corrente:  2 | FPS:  17.9 | Tempo: 45s | Meteo: Soleggiato
+17:56:49 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:49 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:50 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:51 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:52 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:52 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:53 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:54 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:55 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:56 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:58 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:56:59 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:00 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:00 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:01 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:02 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:03 - INFO - Meteo cambiato: Notte serena
+17:57:03 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:04 - INFO - PROGRESSO - Frame:   1051 | Salvati:   70 | Parcheggi frame corrente:  3 | FPS:  17.4 | Tempo: 1m 0s | Meteo: Notte serena
+17:57:07 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:09 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:11 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:13 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:15 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:15 - INFO - SALVATAGGIO - Frame #75: 001541.png (3 annotazioni)
+17:57:16 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:18 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:19 - INFO - PROGRESSO - Frame:   1163 | Salvati:   77 | Parcheggi frame corrente:  3 | FPS:  15.4 | Tempo: 1m 15s | Meteo: Notte serena
+17:57:20 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:21 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:23 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:24 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:26 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:28 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:29 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:31 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:32 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:33 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:34 - INFO - PROGRESSO - Frame:   1319 | Salvati:   87 | Parcheggi frame corrente:  3 | FPS:  14.5 | Tempo: 1m 30s | Meteo: Notte serena
+17:57:34 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:35 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:36 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:37 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:39 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:40 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:41 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:42 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:43 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:44 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:46 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:47 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:49 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:49 - INFO - SALVATAGGIO - Frame #100: 001995.png (2 annotazioni)
+17:57:49 - INFO - PROGRESSO - Frame:   1501 | Salvati:  100 | Parcheggi frame corrente:  0 | FPS:  14.2 | Tempo: 1m 45s | Meteo: Notte serena
+17:57:51 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:52 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:54 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:55 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:56 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:57 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:58 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:57:59 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:00 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:01 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:03 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:03 - INFO - Meteo cambiato: Notte serena
+17:58:04 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:04 - INFO - PROGRESSO - Frame:   1687 | Salvati:  112 | Parcheggi frame corrente:  2 | FPS:  13.9 | Tempo: 2m 0s | Meteo: Notte serena
+17:58:05 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:06 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:07 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:09 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:10 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:11 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:12 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:14 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:15 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:16 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:17 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:18 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:19 - INFO - PROGRESSO - Frame:   1875 | Salvati:  124 | Parcheggi frame corrente:  1 | FPS:  13.8 | Tempo: 2m 16s | Meteo: Notte serena
+17:58:19 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:19 - INFO - SALVATAGGIO - Frame #125: 002464.png (1 annotazioni)
+17:58:20 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:21 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:22 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:23 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:24 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:25 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:26 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:27 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:28 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:29 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:30 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:31 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:32 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:33 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:34 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:34 - INFO - PROGRESSO - Frame:   2105 | Salvati:  140 | Parcheggi frame corrente:  0 | FPS:  13.9 | Tempo: 2m 31s | Meteo: Notte serena
+17:58:35 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:36 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:37 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:38 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:39 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:40 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:41 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:42 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:43 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:44 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:44 - INFO - SALVATAGGIO - Frame #150: 002911.png (4 annotazioni)
+17:58:45 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:46 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:47 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:48 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:49 - INFO - PROGRESSO - Frame:   2321 | Salvati:  154 | Parcheggi frame corrente:  2 | FPS:  14.0 | Tempo: 2m 46s | Meteo: Notte serena
+17:58:50 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:51 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:52 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:53 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:55 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:56 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:57 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:58 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:58:59 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:01 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:02 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:03 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:03 - INFO - Meteo cambiato: Soleggiato
+17:59:04 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:04 - INFO - PROGRESSO - Frame:   2516 | Salvati:  167 | Parcheggi frame corrente:  2 | FPS:  13.9 | Tempo: 3m 1s | Meteo: Soleggiato
+17:59:05 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:05 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:06 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:07 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:08 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:09 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:09 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:10 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:10 - INFO - SALVATAGGIO - Frame #175: 003369.png (2 annotazioni)
+17:59:11 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:12 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:13 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:14 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:15 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:15 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:16 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:17 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:18 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:19 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:19 - INFO - PROGRESSO - Frame:   2780 | Salvati:  185 | Parcheggi frame corrente:  2 | FPS:  14.2 | Tempo: 3m 16s | Meteo: Soleggiato
+17:59:20 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:21 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:22 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:23 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:24 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:25 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:26 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:27 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:28 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:29 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:30 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:31 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:32 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:33 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:35 - INFO - PROGRESSO - Frame:   3000 | Salvati:  199 | Parcheggi frame corrente:  2 | FPS:  14.2 | Tempo: 3m 31s | Meteo: Soleggiato
+17:59:35 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:35 - INFO - SALVATAGGIO - Frame #200: 003896.png (2 annotazioni)
+17:59:36 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:37 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:38 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:39 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:45 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:49 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:50 - INFO - PROGRESSO - Frame:   3098 | Salvati:  206 | Parcheggi frame corrente:  1 | FPS:  13.7 | Tempo: 3m 46s | Meteo: Soleggiato
+17:59:50 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:50 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:51 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:52 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:52 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:53 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:54 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:55 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:56 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:57 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:58 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:59 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+17:59:59 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:00 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:00 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:01 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:01 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:02 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:03 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:03 - INFO - SALVATAGGIO - Frame #225: 004397.png (2 annotazioni)
+18:00:03 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:03 - INFO - Meteo cambiato: Piovoso
+18:00:04 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:05 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:05 - INFO - PROGRESSO - Frame:   3421 | Salvati:  228 | Parcheggi frame corrente:  0 | FPS:  14.2 | Tempo: 4m 1s | Meteo: Piovoso
+18:00:05 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:06 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:07 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:07 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:08 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:09 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:09 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:10 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:11 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:11 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:12 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:13 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:13 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:14 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:15 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:16 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:16 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:17 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:18 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:18 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:19 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:20 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:20 - INFO - SALVATAGGIO - Frame #250: 004892.png (2 annotazioni)
+18:00:20 - INFO - PROGRESSO - Frame:   3751 | Salvati:  250 | Parcheggi frame corrente:  2 | FPS:  14.6 | Tempo: 4m 16s | Meteo: Piovoso
+18:00:20 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:21 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:21 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:22 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:22 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:23 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:24 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:24 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:25 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:25 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:26 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:26 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:27 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:28 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:28 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:29 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:29 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:30 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:31 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:32 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:32 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:33 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:34 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:35 - INFO - PROGRESSO - Frame:   4106 | Salvati:  273 | Parcheggi frame corrente:  2 | FPS:  15.1 | Tempo: 4m 31s | Meteo: Piovoso
+18:00:35 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:36 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:36 - INFO - SALVATAGGIO - Frame #275: 005315.png (2 annotazioni)
+18:00:37 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:37 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:38 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:39 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:40 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:41 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:42 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:42 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:43 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:44 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:44 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:45 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:45 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:46 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:47 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:48 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:48 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:49 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:50 - INFO - PROGRESSO - Frame:   4408 | Salvati:  293 | Parcheggi frame corrente:  1 | FPS:  15.4 | Tempo: 4m 46s | Meteo: Piovoso
+18:00:50 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:50 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:51 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:52 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:53 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:53 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:54 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:54 - INFO - SALVATAGGIO - Frame #300: 005781.png (3 annotazioni)
+18:00:55 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:55 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:56 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:57 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:58 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:58 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:00:59 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:00 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:00 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:01 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:02 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:03 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:03 - INFO - Meteo cambiato: Piovoso
+18:01:03 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:04 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:05 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:05 - INFO - PROGRESSO - Frame:   4726 | Salvati:  315 | Parcheggi frame corrente:  3 | FPS:  15.7 | Tempo: 5m 1s | Meteo: Piovoso
+18:01:05 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:06 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:07 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:08 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:08 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:09 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:10 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:10 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:11 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:12 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:12 - INFO - SALVATAGGIO - Frame #325: 006265.png (0 annotazioni)
+18:01:13 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:13 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:14 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:15 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:15 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:16 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:17 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:18 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:18 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:19 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:20 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:20 - INFO - PROGRESSO - Frame:   5041 | Salvati:  336 | Parcheggi frame corrente:  2 | FPS:  15.9 | Tempo: 5m 16s | Meteo: Piovoso
+18:01:20 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:21 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:22 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:23 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:23 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:24 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:25 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:25 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:26 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:27 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:28 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:28 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:29 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:30 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:30 - INFO - SALVATAGGIO - Frame #350: 006752.png (2 annotazioni)
+18:01:31 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:31 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:32 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:33 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:33 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:34 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:35 - INFO - PROGRESSO - Frame:   5352 | Salvati:  356 | Parcheggi frame corrente:  1 | FPS:  16.1 | Tempo: 5m 31s | Meteo: Piovoso
+18:01:35 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:36 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:36 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:37 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:38 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:38 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:39 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:40 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:41 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:41 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:42 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:42 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:43 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:44 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:44 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:45 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:46 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:47 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:48 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:48 - INFO - SALVATAGGIO - Frame #375: 007237.png (1 annotazioni)
+18:01:48 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:49 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:50 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:50 - INFO - PROGRESSO - Frame:   5673 | Salvati:  378 | Parcheggi frame corrente:  1 | FPS:  16.4 | Tempo: 5m 46s | Meteo: Piovoso
+18:01:50 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:51 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:52 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:53 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:53 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:54 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:55 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:56 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:56 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:57 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:58 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:59 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:01:59 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:00 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:01 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:01 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:02 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:03 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:03 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:03 - INFO - Meteo cambiato: Piovoso
+18:02:04 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:05 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:05 - INFO - PROGRESSO - Frame:   5993 | Salvati:  399 | Parcheggi frame corrente:  0 | FPS:  16.6 | Tempo: 6m 1s | Meteo: Piovoso
+18:02:05 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:05 - INFO - SALVATAGGIO - Frame #400: 007705.png (0 annotazioni)
+18:02:06 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:06 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:07 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:08 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:08 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:09 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:09 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:10 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:10 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:11 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:12 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:12 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:13 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:13 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:14 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:15 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:15 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:16 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:16 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:17 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:18 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:18 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:19 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:20 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:20 - INFO - PROGRESSO - Frame:   6368 | Salvati:  424 | Parcheggi frame corrente:  2 | FPS:  16.9 | Tempo: 6m 16s | Meteo: Piovoso
+18:02:20 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:20 - INFO - SALVATAGGIO - Frame #425: 008127.png (2 annotazioni)
+18:02:21 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:22 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:22 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:23 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:24 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:24 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:25 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:25 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:26 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:27 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:28 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:28 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:29 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:30 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:31 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:32 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:32 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:33 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:34 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:35 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:35 - INFO - PROGRESSO - Frame:   6682 | Salvati:  445 | Parcheggi frame corrente:  2 | FPS:  17.1 | Tempo: 6m 31s | Meteo: Piovoso
+18:02:35 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:36 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:37 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:38 - INFO - Salvataggio immagini in dataset-20260204_1755/images/rgb
+18:02:38 - INFO - Terminazione richiesta dall'utente
+18:02:38 - INFO - === STATISTICHE FINALI ===
+18:02:38 - INFO - Tempo totale di esecuzione: 6m 34s
+18:02:38 - INFO - Frame processati: 6742
+18:02:38 - INFO - Frame salvati: 449
+18:02:38 - INFO - Parcheggi totali rilevati: 10629
+18:02:38 - INFO - Annotazioni totali: 10629
+18:02:38 - INFO - FPS medio: 17.08
+18:02:38 - INFO - Annotazioni medie per frame salvato: 23.67
+18:02:38 - INFO - Dataset salvato in: dataset-20260204_1755
+18:02:38 - INFO - Avvio pulizia risorse...
+18:02:38 - ERROR - Errore durante pulizia risorse: trying to operate on a destroyed actor; an actor's function was called, but the actor is already destroyed.
+18:02:38 - INFO - === FINE GENERAZIONE DATASET ===
+18:06:02 - INFO - === AVVIO GENERAZIONE DATASET CARLA ===
+18:06:02 - INFO - Dataset verrà salvato in: dataset-20260204_1806
+18:06:02 - INFO - Connessione al server CARLA su localhost...
+18:06:04 - INFO - Connesso al mondo CARLA con successo
+18:06:05 - INFO - Modalità sincrona attivata (20 FPS)
+18:06:05 - INFO - Ricerca posti di parcheggio in corso...
+18:06:05 - INFO - Trovati 47 posti di parcheggio
+18:06:05 - INFO - Spawn del veicolo ego...
+18:06:05 - INFO - Veicolo ego spawned con successo
+18:06:05 - INFO - Configurazione sensori (RGB + Segmentazione)...
+18:06:05 - INFO - Sensori configurati e attivi
+18:06:09 - INFO - Autopilota attivato
+18:06:09 - INFO - Configurazione traffico NPC...
+18:06:09 - INFO - Attivati 30 veicoli NPC
+18:06:09 - INFO - === INIZIO GENERAZIONE DATASET ===
+18:06:09 - INFO - Comandi: 'p' = debug visivo, 'q' = termina
+18:06:10 - INFO - Salvataggio immagini in dataset-20260204_1806/images/rgb
+18:06:11 - INFO - Salvataggio immagini in dataset-20260204_1806/images/rgb
+18:06:12 - INFO - Salvataggio immagini in dataset-20260204_1806/images/rgb
+18:06:12 - INFO - Salvataggio immagini in dataset-20260204_1806/images/rgb
+18:06:12 - INFO - Salvataggio immagini in dataset-20260204_1806/images/rgb
+18:06:13 - INFO - Salvataggio immagini in dataset-20260204_1806/images/rgb
+18:06:13 - INFO - Terminazione richiesta dall'utente
+18:06:13 - INFO - === STATISTICHE FINALI ===
+18:06:13 - INFO - Tempo totale di esecuzione: 4s
+18:06:13 - INFO - Frame processati: 91
+18:06:13 - INFO - Frame salvati: 6
+18:06:13 - INFO - Parcheggi totali rilevati: 243
+18:06:13 - INFO - Annotazioni totali: 243
+18:06:13 - INFO - FPS medio: 22.73
+18:06:13 - INFO - Annotazioni medie per frame salvato: 40.50
+18:06:13 - INFO - Dataset salvato in: dataset-20260204_1806
+18:06:13 - INFO - Avvio pulizia risorse...
+18:08:16 - INFO - === AVVIO GENERAZIONE DATASET CARLA ===
+18:08:16 - INFO - Dataset verrà salvato in: dataset-20260204_1808
+18:08:16 - INFO - Connessione al server CARLA su localhost...
+18:08:18 - INFO - Connesso al mondo CARLA con successo
+18:08:18 - INFO - Modalità sincrona attivata (20 FPS)
+18:08:18 - INFO - Ricerca posti di parcheggio in corso...
+18:08:18 - INFO - Trovati 47 posti di parcheggio
+18:08:18 - INFO - Spawn del veicolo ego...
+18:08:18 - INFO - Veicolo ego spawned con successo
+18:08:18 - INFO - Configurazione sensori (RGB + Segmentazione)...
+18:08:18 - INFO - Sensori configurati e attivi
+18:08:22 - INFO - Autopilota attivato
+18:08:22 - INFO - Configurazione traffico NPC...
+18:08:22 - INFO - Attivati 30 veicoli NPC
+18:08:22 - INFO - === INIZIO GENERAZIONE DATASET ===
+18:08:22 - INFO - Comandi: 'p' = debug visivo, 'q' = termina
+18:08:23 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:24 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:24 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:25 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:25 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:26 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:26 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:27 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:27 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:28 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:28 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:29 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:29 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:29 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:30 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:30 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:31 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:31 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:32 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:32 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:33 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:33 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:34 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:34 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:35 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:35 - INFO - SALVATAGGIO - Frame #25: 019533.png (2 annotazioni)
+18:08:35 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:36 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:36 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:36 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:37 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:37 - INFO - PROGRESSO - Frame:    454 | Salvati:   30 | Parcheggi frame corrente:  3 | FPS:  30.2 | Tempo: 15s | Meteo: Soleggiato
+18:08:37 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:38 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:38 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:39 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:39 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:40 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:40 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:41 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:41 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:42 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:42 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:42 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:43 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:43 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:44 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:44 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:45 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:45 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:46 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:46 - INFO - Salvataggio immagini in dataset-20260204_1808/images/rgb
+18:08:46 - INFO - SALVATAGGIO - Frame #50: 019908.png (1 annotazioni)
+18:08:46 - INFO - Terminazione richiesta dall'utente
+18:08:46 - INFO - === STATISTICHE FINALI ===
+18:08:46 - INFO - Tempo totale di esecuzione: 24s
+18:08:46 - INFO - Frame processati: 751
+18:08:46 - INFO - Frame salvati: 50
+18:08:46 - INFO - Parcheggi totali rilevati: 1609
+18:08:46 - INFO - Annotazioni totali: 1609
+18:08:46 - INFO - FPS medio: 31.23
+18:08:46 - INFO - Annotazioni medie per frame salvato: 32.18
+18:08:46 - INFO - Dataset salvato in: dataset-20260204_1808
+18:08:46 - INFO - Avvio pulizia risorse...
+15:33:27 - INFO - === AVVIO GENERAZIONE DATASET CARLA ===
+15:33:27 - INFO - Dataset verrà salvato in: dataset-20260205_1533
+15:33:27 - INFO - Connessione al server CARLA su localhost...
+15:33:46 - INFO - === AVVIO GENERAZIONE DATASET CARLA ===
+15:33:46 - INFO - Dataset verrà salvato in: dataset-20260205_1533
+15:33:46 - INFO - Connessione al server CARLA su localhost...
+15:33:56 - ERROR - Errore connessione CARLA: time-out of 10000ms while waiting for the simulator, make sure the simulator is ready and connected to localhost:2000
+15:34:01 - INFO - === AVVIO GENERAZIONE DATASET CARLA ===
+15:34:01 - INFO - Dataset verrà salvato in: dataset-20260205_1534
+15:34:01 - INFO - Connessione al server CARLA su localhost...
+15:34:11 - INFO - Connesso al mondo CARLA con successo
+15:34:13 - INFO - Modalità sincrona attivata (20 FPS)
+15:34:13 - INFO - Ricerca posti di parcheggio in corso...
+15:34:13 - INFO - Trovati 91 posti di parcheggio
+15:34:13 - INFO - Spawn del veicolo ego...
+15:34:13 - INFO - Veicolo ego spawned con successo
+15:34:13 - INFO - Configurazione sensori (RGB + Segmentazione)...
+15:34:13 - INFO - Sensori configurati e attivi
+15:34:13 - INFO - Autopilota attivato
+15:34:13 - INFO - Configurazione traffico NPC...
+15:34:14 - INFO - Attivati 30 veicoli NPC
+15:34:14 - INFO - === INIZIO GENERAZIONE DATASET ===
+15:34:14 - INFO - Comandi: 'p' = debug visivo, 'q' = termina
+15:34:15 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:16 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:17 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:17 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:20 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:21 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:21 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:22 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:23 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:24 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:25 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:26 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:27 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:30 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:30 - INFO - PROGRESSO - Frame:    211 | Salvati:   14 | Parcheggi frame corrente:  3 | FPS:  12.9 | Tempo: 16s | Meteo: Soleggiato
+15:34:32 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:33 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:33 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:34 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:34 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:35 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:35 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:36 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:36 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:37 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:38 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:38 - INFO - SALVATAGGIO - Frame #25: 000475.png (3 annotazioni)
+15:34:38 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:39 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:39 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:40 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:41 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:41 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:42 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:43 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:43 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:44 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:45 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:45 - INFO - PROGRESSO - Frame:    543 | Salvati:   36 | Parcheggi frame corrente:  3 | FPS:  17.3 | Tempo: 31s | Meteo: Soleggiato
+15:34:45 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:46 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:47 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:48 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:48 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:49 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:50 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:50 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:51 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:52 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:52 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:53 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:54 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:54 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:54 - INFO - SALVATAGGIO - Frame #50: 000855.png (4 annotazioni)
+15:34:55 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:56 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:56 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:57 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:58 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:58 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:59 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:34:59 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:00 - INFO - PROGRESSO - Frame:    878 | Salvati:   58 | Parcheggi frame corrente:  6 | FPS:  18.9 | Tempo: 46s | Meteo: Soleggiato
+15:35:00 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:01 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:02 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:02 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:03 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:04 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:04 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:05 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:05 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:06 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:07 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:07 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:08 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:08 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:09 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:10 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:10 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:10 - INFO - SALVATAGGIO - Frame #75: 001233.png (2 annotazioni)
+15:35:11 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:11 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:12 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:13 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:13 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:13 - INFO - Meteo cambiato: Soleggiato
+15:35:14 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:14 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:15 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:15 - INFO - PROGRESSO - Frame:   1247 | Salvati:   83 | Parcheggi frame corrente:  6 | FPS:  20.3 | Tempo: 1m 1s | Meteo: Soleggiato
+15:35:15 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:16 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:16 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:17 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:17 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:18 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:18 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:19 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:19 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:20 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:21 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:21 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:22 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:22 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:23 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:24 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:24 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:24 - INFO - SALVATAGGIO - Frame #100: 001608.png (4 annotazioni)
+15:35:25 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:25 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:26 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:26 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:27 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:27 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:28 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:28 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:29 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:29 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:30 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:30 - INFO - PROGRESSO - Frame:   1666 | Salvati:  111 | Parcheggi frame corrente:  2 | FPS:  21.8 | Tempo: 1m 16s | Meteo: Soleggiato
+15:35:30 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:31 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:31 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:32 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:32 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:33 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:33 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:34 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:34 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:35 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:35 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:36 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:36 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:37 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:37 - INFO - SALVATAGGIO - Frame #125: 001983.png (2 annotazioni)
+15:35:37 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:38 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:38 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:39 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:39 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:40 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:40 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:41 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:41 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:42 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:43 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:43 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:44 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:44 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:45 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:45 - INFO - PROGRESSO - Frame:   2102 | Salvati:  140 | Parcheggi frame corrente:  2 | FPS:  23.0 | Tempo: 1m 31s | Meteo: Soleggiato
+15:35:45 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:46 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:47 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:47 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:48 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:48 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:49 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:50 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:50 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:51 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:51 - INFO - SALVATAGGIO - Frame #150: 002358.png (1 annotazioni)
+15:35:51 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:52 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:52 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:53 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:53 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:54 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:54 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:55 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:55 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:56 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:57 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:57 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:58 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:58 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:59 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:35:59 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:36:00 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:36:00 - INFO - PROGRESSO - Frame:   2512 | Salvati:  167 | Parcheggi frame corrente:  2 | FPS:  23.6 | Tempo: 1m 46s | Meteo: Soleggiato
+15:36:00 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:36:01 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:36:01 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:36:02 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:36:02 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:36:03 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:36:03 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:36:04 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:36:04 - INFO - SALVATAGGIO - Frame #175: 002733.png (2 annotazioni)
+15:36:04 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:36:05 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:36:06 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:36:06 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:36:07 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:36:07 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:36:08 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:36:08 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:36:09 - INFO - Salvataggio immagini in dataset-20260205_1534/images/rgb
+15:36:09 - WARNING - Interruzione da tastiera (Ctrl+C)
+15:36:09 - INFO - === STATISTICHE FINALI ===
+15:36:09 - INFO - Tempo totale di esecuzione: 1m 55s
+15:36:09 - INFO - Frame processati: 2764
+15:36:09 - INFO - Frame salvati: 184
+15:36:09 - INFO - Parcheggi totali rilevati: 7741
+15:36:09 - INFO - Annotazioni totali: 7741
+15:36:09 - INFO - FPS medio: 23.93
+15:36:09 - INFO - Annotazioni medie per frame salvato: 42.07
+15:36:09 - INFO - Dataset salvato in: dataset-20260205_1534
+15:36:09 - INFO - Avvio pulizia risorse...
+15:38:11 - INFO - === AVVIO GENERAZIONE DATASET CARLA ===
+15:38:11 - INFO - Dataset verrà salvato in: dataset-20260205_1538
+15:38:11 - INFO - Connessione al server CARLA su localhost...
+15:38:13 - INFO - Connesso al mondo CARLA con successo
+15:38:13 - INFO - Modalità sincrona attivata (20 FPS)
+15:38:13 - INFO - Ricerca posti di parcheggio in corso...
+15:38:58 - INFO - Trovati 118 posti di parcheggio
+15:38:58 - INFO - Spawn del veicolo ego...
+15:38:58 - INFO - Veicolo ego spawned con successo
+15:38:58 - INFO - Configurazione sensori (RGB + Segmentazione)...
+15:38:58 - INFO - Sensori configurati e attivi
+15:39:02 - INFO - Autopilota attivato
+15:39:02 - INFO - Configurazione traffico NPC...
+15:39:02 - INFO - Attivati 29 veicoli NPC
+15:39:02 - INFO - === INIZIO GENERAZIONE DATASET ===
+15:39:02 - INFO - Comandi: 'p' = debug visivo, 'q' = termina
+15:39:04 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:04 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:05 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:06 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:06 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:07 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:08 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:08 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:09 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:09 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:10 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:10 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:11 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:11 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:12 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:13 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:13 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:14 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:14 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:15 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:15 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:16 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:17 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:17 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:17 - INFO - PROGRESSO - Frame:    361 | Salvati:   24 | Parcheggi frame corrente:  3 | FPS:  24.0 | Tempo: 15s | Meteo: Soleggiato
+15:39:18 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:18 - INFO - SALVATAGGIO - Frame #25: 012899.png (3 annotazioni)
+15:39:18 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:19 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:20 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:20 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:21 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:22 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:22 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:23 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:23 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:24 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:25 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:25 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:26 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:27 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:27 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:28 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:29 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:29 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:30 - INFO - Salvataggio immagini in dataset-20260205_1538/images/rgb
+15:39:30 - WARNING - Interruzione da tastiera (Ctrl+C)
+15:39:30 - INFO - === STATISTICHE FINALI ===
+15:39:30 - INFO - Tempo totale di esecuzione: 27s
+15:39:30 - INFO - Frame processati: 668
+15:39:30 - INFO - Frame salvati: 44
+15:39:30 - INFO - Parcheggi totali rilevati: 1954
+15:39:30 - INFO - Annotazioni totali: 1954
+15:39:30 - INFO - FPS medio: 23.93
+15:39:30 - INFO - Annotazioni medie per frame salvato: 44.41
+15:39:30 - INFO - Dataset salvato in: dataset-20260205_1538
+15:39:30 - INFO - Avvio pulizia risorse...
+15:40:49 - INFO - === AVVIO GENERAZIONE DATASET CARLA ===
+15:40:49 - INFO - Dataset verrà salvato in: dataset-20260205_1540
+15:40:49 - INFO - Connessione al server CARLA su localhost...
+15:40:51 - INFO - Connesso al mondo CARLA con successo
+15:40:52 - INFO - Modalità sincrona attivata (20 FPS)
+15:40:52 - INFO - Ricerca posti di parcheggio in corso...
+15:41:36 - INFO - === AVVIO GENERAZIONE DATASET CARLA ===
+15:41:36 - INFO - Dataset verrà salvato in: dataset-20260205_1541
+15:41:36 - INFO - Connessione al server CARLA su localhost...
+15:41:38 - INFO - Connesso al mondo CARLA con successo
+15:41:39 - INFO - Modalità sincrona attivata (20 FPS)
+15:41:39 - INFO - Ricerca posti di parcheggio in corso...
+15:42:16 - INFO - Trovati 109 posti di parcheggio
+15:42:16 - INFO - Spawn del veicolo ego...
+15:42:16 - INFO - Veicolo ego spawned con successo
+15:42:16 - INFO - Configurazione sensori (RGB + Segmentazione)...
+15:42:16 - INFO - Sensori configurati e attivi
+15:42:16 - INFO - Autopilota attivato
+15:42:16 - INFO - Configurazione traffico NPC...
+15:42:16 - INFO - Attivati 30 veicoli NPC
+15:42:16 - INFO - === INIZIO GENERAZIONE DATASET ===
+15:42:16 - INFO - Comandi: 'p' = debug visivo, 'q' = termina
+15:42:17 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:18 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:19 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:19 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:20 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:21 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:21 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:23 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:23 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:24 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:24 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:25 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:25 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:26 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:26 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:27 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:28 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:28 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:29 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:29 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:30 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:30 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:31 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:31 - INFO - PROGRESSO - Frame:    349 | Salvati:   23 | Parcheggi frame corrente:  2 | FPS:  23.2 | Tempo: 15s | Meteo: Soleggiato
+15:42:31 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:32 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:32 - INFO - SALVATAGGIO - Frame #25: 003421.png (2 annotazioni)
+15:42:33 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:33 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:34 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:34 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:35 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:36 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:36 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:37 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:38 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:38 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:39 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:39 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:40 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:41 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:41 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:42 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:42 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:43 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:44 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:44 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:45 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:46 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:46 - INFO - PROGRESSO - Frame:    711 | Salvati:   47 | Parcheggi frame corrente:  2 | FPS:  23.7 | Tempo: 30s | Meteo: Soleggiato
+15:42:46 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:47 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:48 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:48 - INFO - SALVATAGGIO - Frame #50: 003838.png (0 annotazioni)
+15:42:49 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:50 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:50 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:51 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:52 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:53 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:54 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:54 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:55 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:56 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:57 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:58 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:59 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:42:59 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:00 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:01 - INFO - PROGRESSO - Frame:    989 | Salvati:   65 | Parcheggi frame corrente:  0 | FPS:  21.9 | Tempo: 45s | Meteo: Soleggiato
+15:43:01 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:02 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:03 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:04 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:05 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:05 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:06 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:07 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:08 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:09 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:09 - INFO - SALVATAGGIO - Frame #75: 004234.png (0 annotazioni)
+15:43:10 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:10 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:11 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:12 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:13 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:14 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:15 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:16 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:16 - INFO - Meteo cambiato: Piovoso
+15:43:16 - INFO - PROGRESSO - Frame:   1255 | Salvati:   83 | Parcheggi frame corrente:  0 | FPS:  20.9 | Tempo: 1m 0s | Meteo: Piovoso
+15:43:16 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:17 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:18 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:19 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:20 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:21 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:22 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:22 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:23 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:24 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:25 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:26 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:27 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:28 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:28 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:29 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:30 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:30 - INFO - SALVATAGGIO - Frame #100: 004616.png (0 annotazioni)
+15:43:31 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:31 - INFO - PROGRESSO - Frame:   1520 | Salvati:  101 | Parcheggi frame corrente:  0 | FPS:  20.2 | Tempo: 1m 15s | Meteo: Piovoso
+15:43:32 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:33 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:33 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:34 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:35 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:36 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:37 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:38 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:39 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:40 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:40 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:41 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:43 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:44 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:44 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:45 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:46 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:46 - INFO - PROGRESSO - Frame:   1771 | Salvati:  118 | Parcheggi frame corrente:  0 | FPS:  19.6 | Tempo: 1m 30s | Meteo: Piovoso
+15:43:47 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:48 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:49 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:50 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:51 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:52 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:52 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:52 - INFO - SALVATAGGIO - Frame #125: 004998.png (0 annotazioni)
+15:43:53 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:54 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:55 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:56 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:57 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:58 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:58 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:43:59 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:00 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:01 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:01 - INFO - PROGRESSO - Frame:   2027 | Salvati:  135 | Parcheggi frame corrente:  0 | FPS:  19.3 | Tempo: 1m 45s | Meteo: Piovoso
+15:44:02 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:03 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:04 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:05 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:05 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:06 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:07 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:08 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:09 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:10 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:11 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:12 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:13 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:14 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:15 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:15 - INFO - SALVATAGGIO - Frame #150: 005411.png (2 annotazioni)
+15:44:16 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:16 - INFO - Meteo cambiato: Soleggiato
+15:44:16 - INFO - PROGRESSO - Frame:   2275 | Salvati:  151 | Parcheggi frame corrente:  2 | FPS:  18.9 | Tempo: 2m 0s | Meteo: Soleggiato
+15:44:17 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:17 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:18 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:19 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:20 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:21 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:22 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:23 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:24 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:25 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:26 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:27 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:27 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:28 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:29 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:30 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:31 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:31 - INFO - PROGRESSO - Frame:   2527 | Salvati:  168 | Parcheggi frame corrente:  2 | FPS:  18.7 | Tempo: 2m 15s | Meteo: Soleggiato
+15:44:32 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:33 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:33 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:34 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:35 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:36 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:37 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:37 - INFO - SALVATAGGIO - Frame #175: 005804.png (2 annotazioni)
+15:44:38 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:39 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:40 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:41 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:42 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:43 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:43 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:44 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:45 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:46 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:46 - INFO - PROGRESSO - Frame:   2781 | Salvati:  185 | Parcheggi frame corrente:  2 | FPS:  18.5 | Tempo: 2m 30s | Meteo: Soleggiato
+15:44:47 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:48 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:49 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:49 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:50 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:51 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:52 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:53 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:54 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:55 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:56 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:57 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:58 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:44:59 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:00 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:00 - INFO - SALVATAGGIO - Frame #200: 006207.png (2 annotazioni)
+15:45:01 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:01 - INFO - PROGRESSO - Frame:   3025 | Salvati:  201 | Parcheggi frame corrente:  2 | FPS:  18.3 | Tempo: 2m 45s | Meteo: Soleggiato
+15:45:02 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:03 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:04 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:05 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:06 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:07 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:08 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:09 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:10 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:11 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:12 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:14 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:15 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:16 - INFO - Meteo cambiato: Piovoso
+15:45:16 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:16 - INFO - PROGRESSO - Frame:   3231 | Salvati:  215 | Parcheggi frame corrente:  2 | FPS:  17.9 | Tempo: 3m 0s | Meteo: Piovoso
+15:45:17 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:18 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:19 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:20 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:21 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:21 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:22 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:23 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:24 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:25 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:25 - INFO - SALVATAGGIO - Frame #225: 006649.png (1 annotazioni)
+15:45:26 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:27 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:28 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:29 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:30 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:31 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:31 - INFO - PROGRESSO - Frame:   3479 | Salvati:  231 | Parcheggi frame corrente:  4 | FPS:  17.8 | Tempo: 3m 15s | Meteo: Piovoso
+15:45:32 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:32 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:33 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:34 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:35 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:36 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:37 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:38 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:39 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:40 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:40 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:41 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:42 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:43 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:44 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:45 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:46 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:46 - INFO - PROGRESSO - Frame:   3733 | Salvati:  248 | Parcheggi frame corrente:  4 | FPS:  17.7 | Tempo: 3m 30s | Meteo: Piovoso
+15:45:47 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:47 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:48 - INFO - SALVATAGGIO - Frame #250: 007024.png (3 annotazioni)
+15:45:48 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:49 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:50 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:51 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:52 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:53 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:54 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:55 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:55 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:56 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:57 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:58 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:45:59 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:46:00 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:46:00 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:46:01 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:46:01 - INFO - PROGRESSO - Frame:   3994 | Salvati:  266 | Parcheggi frame corrente:  1 | FPS:  17.7 | Tempo: 3m 45s | Meteo: Piovoso
+15:46:02 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:46:03 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:46:04 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:46:05 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:46:05 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:46:06 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:46:07 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:46:08 - INFO - Salvataggio immagini in dataset-20260205_1541/images/rgb
+15:46:09 - INFO - Terminazione richiesta dall'utente
+15:46:09 - INFO - === STATISTICHE FINALI ===
+15:46:09 - INFO - Tempo totale di esecuzione: 3m 52s
+15:46:09 - INFO - Frame processati: 4119
+15:46:09 - INFO - Frame salvati: 274
+15:46:09 - INFO - Parcheggi totali rilevati: 6873
+15:46:09 - INFO - Annotazioni totali: 6873
+15:46:09 - INFO - FPS medio: 17.71
+15:46:09 - INFO - Annotazioni medie per frame salvato: 25.08
+15:46:09 - INFO - Dataset salvato in: dataset-20260205_1541
+15:46:09 - INFO - Avvio pulizia risorse...
+15:46:09 - ERROR - Errore durante pulizia risorse: trying to operate on a destroyed actor; an actor's function was called, but the actor is already destroyed.
+15:46:09 - INFO - === FINE GENERAZIONE DATASET ===
